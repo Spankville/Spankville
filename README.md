@@ -1,16 +1,23 @@
-## Hi there 👋
+<a href="https://spankville.neocities.org/"><img src="wired/signal.gif" width="100%" alt="spankville // connected to the wired — pink moon over the power lines"></a>
 
-<!--
-**Spankville/Spankville** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <a href="https://spankville.neocities.org/"><img src="wired/home.png" width="32%" alt="Neocities"></a>
+  <a href="https://myanimelist.net/animelist/Spankville"><img src="wired/anime.png" width="32%" alt="MyAnimeList"></a>
+  <a href="https://spankville.atabook.org/"><img src="wired/book.png" width="32%" alt="Sign my guestbook"></a>
+</p>
 
-Here are some ideas to get you started:
+<p align="center"><samp>◥ ◣ . ◢ ◤</samp></p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+  <samp>hey, i'm spankville. usually sleepy, always tinkering.</samp><br>
+  <samp>i make games, animation tools and little corners of the wired.</samp>
+</p>
+
+<p align="center">
+  <samp><a href="https://spankville.neocities.org/#anime">serial experiments lain</a> ✦ <a href="https://spankville.neocities.org/#gus">lil peep</a> ✦ <a href="https://spankville.neocities.org/#nova">nova.exe</a></samp>
+</p>
+
+<p align="center">
+  <a href="https://spankville.neocities.org/"><img src="wired/spankville.gif" width="88" height="31" alt="Visit Spankville"></a><br>
+  <sub><samp>leave a trace in the <a href="https://spankville.atabook.org/">guestbook</a> ✧</samp></sub>
+</p>
